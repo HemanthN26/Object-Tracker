@@ -1,9 +1,12 @@
-# Object Tracker (OpenCV)
+#  Object Tracker (OpenCV)
 
 A real time object tracking project using Python and OpenCV.  
-You can choose between multiple trackers (Boosting, MIL, KCF, TLD, MedianFlow).  
+Choose between multiple trackers at runtime (Boosting, MIL, KCF, TLD, MedianFlow), select an ROI with your mouse, and watch the tracker follow it in your webcam feed.
 
-## Run
-```bash
-pip install -r requirements.txt
-python tracker.py
+---
+
+##  Features
+- Interactive ROI selection
+- Multiple classic OpenCV trackers (Boosting, MIL, KCF, TLD, MedianFlow)
+- Live drawing of bounding box + tracker name
+- Clean, minimal code that’s easy to extend
